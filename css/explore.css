@@ -278,10 +278,12 @@ aside {
 
     @media (min-width: 1024px) {
         body {
+            display: grid;
             grid-template-rows: auto minmax(0, 1fr);
         }
 
         .pclayout {
+            display: grid;
             grid-template-columns: minmax(200px, 250px) minmax(0, 1fr) minmax(250px, 300px);
             gap: 20px;
         }
