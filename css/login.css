@@ -34,6 +34,10 @@ body {
     flex: 1;
 }
 
+.hidden {
+    display: none;
+}
+
 .logo {
     width: 100%;
     display: block;
@@ -192,7 +196,7 @@ button {
     position: relative;
 }
 
-.input-wrapper-p svg:first-child {
+.input-wrapper-p>svg:first-child {
     position: absolute;
     top: 4px;
     left: 12px;
@@ -200,7 +204,7 @@ button {
     color: #68749a;
 }
 
-.input-wrapper-p svg:nth-child(3) {
+.eye {
     position: absolute;
     top: 6px;
     right: 12px;
@@ -208,13 +212,14 @@ button {
     color: #68749a;
 }
 
-/* .input-wrapper-p svg:nth-child(4){
+.eye-off {
     position: absolute;
     top: 6px;
     right: 12px;
     width: 21px;
     color: #68749a;
- } */
+}
+
 button:hover {
     background-color: #4524cc;
     cursor: pointer;
