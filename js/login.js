@@ -1,4 +1,4 @@
-// Password Toggle Button Code.
+// Password Toggle Button:
 const password = document.querySelector("#password");
 const eyeIcon = document.querySelector(".eye");
 const eyeOffIcon = document.querySelector(".eye-off");
@@ -15,6 +15,10 @@ toggleBtn.addEventListener("click", () => {
     }
 }
 );
+
+// Form Validation:
+
+
 
 
 
