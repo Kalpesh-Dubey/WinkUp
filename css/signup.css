@@ -91,27 +91,19 @@ body {
     font-weight: 700;
 }
 
-.sp {
-    text-align: left;
-    margin-top: 5px;
-    margin-bottom: 10px;
-    font-size: 16px;
-    font-weight: 500;
-    color: #77788f;
-}
 
 label {
     display: block;
     font-size: 1rem;
     margin-bottom: 5px;
-    font-weight: 500;
+    font-weight: 450;
 }
 
 input {
     width: 100%;
     border: 1px solid #ccc;
     border-radius: 6px;
-    margin-bottom: 13px;
+    margin-bottom: 8px;
     height: 35px;
     padding-left: 40px;
     font-weight: 500;
@@ -121,7 +113,7 @@ input {
     font-weight: 400;
 }
 
-.login-form a {
+.signup-form a {
     display: block;
     text-align: end;
     text-decoration: none;
@@ -132,7 +124,7 @@ input {
 
 }
 
-button {
+.btn {
     width: 100%;
     height: 35px;
     border: none;
@@ -143,31 +135,11 @@ button {
     margin-bottom: 10px;
 }
 
-/* .divider {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #85859D;
-}
 
-.divider span:first-child {
-    border: 1px solid #ddd;
-    flex: 1;
-}
-
-.divider span:nth-child(3) {
-    border: 1px solid #ddd;
-    flex: 1;
-}
-
-.divider p:nth-child(2) {
-    padding: 0 10px;
-} */
 
 .authentication .s-para {
     display: block;
-    margin-top: 20px;
+    margin-top: 2px;
     text-align: center;
     color: #77788f;
     transition: color 0.3s ease;
@@ -198,7 +170,7 @@ button {
     position: relative;
 }
 
-.input-wrapper-p svg:first-child {
+.input-wrapper-p>svg:first-child {
     position: absolute;
     top: 4px;
     left: 12px;
@@ -206,13 +178,7 @@ button {
     color: #68749a;
 }
 
-.input-wrapper-p svg:nth-child(3) {
-    position: absolute;
-    top: 6px;
-    right: 12px;
-    width: 21px;
-    color: #68749a;
-}
+
 
 /* .input-wrapper-p svg:nth-child(4){
     position: absolute;
@@ -221,13 +187,13 @@ button {
     width: 21px;
     color: #68749a;
  } */
-button:hover {
+.btn:hover {
     background-color: #4524cc;
     cursor: pointer;
 
 }
 
-.login-form a:hover {
+.signup-form a:hover {
     color: #4d20c9;
     text-decoration: underline;
     cursor: pointer;
@@ -255,7 +221,60 @@ button:hover {
     display: none;
 }
 
-@media(max-width:600px) {
+.password-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 6px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: #68749a;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.c-hidden {
+    display: none;
+}
+
+.c-password-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 6px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: #68749a;
+    cursor: pointer;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin: 0 0 2px;
+}
+
+.error-message:empty {
+    display: none;
+}
+
+.input-error {
+    border-color: #dc2626;
+    background-color: #fff5f5;
+}
+
+
+
+@media(max-width:599px) {
     body {
         margin: 0;
         padding: 0;
@@ -304,12 +323,10 @@ button:hover {
 
     }
 
-    .sp {
-        text-align: center;
 
-    }
 
 }
+
 
 @media (max-height:600px) and (orientation: landscape) {
     .main {

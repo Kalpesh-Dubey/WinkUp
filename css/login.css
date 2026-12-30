@@ -114,13 +114,13 @@ input {
     width: 100%;
     border: 1px solid #ccc;
     border-radius: 6px;
-    margin-bottom: 13px;
     height: 35px;
     padding-left: 40px;
     font-weight: 400;
     color: #85849c;
     padding-right: 40px;
     transition: background-color 0.3s ease;
+    margin-bottom: 5px;
 }
 
 .login-form a {
@@ -146,24 +146,6 @@ input {
 }
 
 
-/* .divider{
-    width:100%;
-    display:flex;
-    justify-content: center;
-    align-items: center;
-    color:#85859D;
-}
-.divider span:first-child{
-    border: 1px solid #ddd;
-    flex:1;
-}
-.divider span:nth-child(3){
-    border: 1px solid #ddd;
-    flex:1;
-}
-.divider p:nth-child(2){
-   padding:0 10px;
-} */
 .authentication .para {
     display: block;
     margin-top: 20px;
@@ -242,6 +224,21 @@ input {
     color: #4d20c9;
     text-decoration: underline;
     cursor: pointer;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin: 0 0 2px;
+}
+
+.error-message:empty {
+    display: none;
+}
+
+.input-error {
+    border-color: #dc2626;
+    background-color: #fff5f5;
 }
 
 @media(max-width:600px) {
