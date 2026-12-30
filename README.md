@@ -21,6 +21,8 @@ Explore the individual pages of WinkUp:
 | Login | [View Login](https://kalpesh-dubey.github.io/WinkUp/html/login.html) |
 | Profile Page | [View Profile](https://kalpesh-dubey.github.io/WinkUp/html/profilepage.html) |
 | Signup | [View Signup](https://kalpesh-dubey.github.io/WinkUp/html/signup.html) |
+| index page | [View Signup](https://kalpesh-dubey.github.io/WinkUp/html/index.html) |
+
 
 **Project Links:**
 - [GitHub Repository](https://github.com/Kalpesh-Dubey/WinkUp)
