@@ -1,104 +1,80 @@
 # 💜 WinkUp — Connect. Share. Express.
 
-**A Social Media Platform | Frontend to Full-Stack Development**
+**A Social Media Web Application | Full-Stack Development Project**
 
-WinkUp is a social media platform project inspired by modern social networking applications. It aims to provide users with a space to connect, share moments, discover content, and express themselves through an engaging and user-friendly experience.
+WinkUp is a social media web application inspired by modern social networking platforms. It aims to provide users with a space to connect, share moments, discover content, and express themselves through an engaging and responsive user interface.
 
-The project is being developed from the ground up, starting with HTML and CSS and progressively moving towards JavaScript, React, Node.js, Express.js, and MongoDB.
+This is a personal, hands-on development project built while learning and implementing modern web development technologies. The project started with HTML, CSS and JavaScript and is progressively migrating towards React.js and the MERN stack.
 
-The goal is to build a complete, responsive, and functional social media application while learning and implementing real-world web development concepts.
+**Project Status:** 🚧 Actively in Development
 
 ---
 
 ## 🌐 Live Demo
 
-- **Live Website:** [Visit WinkUp](https://kalpesh-dubey.github.io/WinkUp/)
-- **GitHub Repository:** [View Source Code](https://github.com/Kalpesh-Dubey/WinkUp.git)
+Explore the individual pages of WinkUp:
+
+| Page | Live Preview |
+|---|---|
+| Explore | [View Explore](https://kalpesh-dubey.github.io/WinkUp/html/explore.html) |
+| Home | [View Home](https://kalpesh-dubey.github.io/WinkUp/html/home.html) |
+| Login | [View Login](https://kalpesh-dubey.github.io/WinkUp/html/login.html) |
+| Profile Page | [View Profile](https://kalpesh-dubey.github.io/WinkUp/html/profilepage.html) |
+| Signup | [View Signup](https://kalpesh-dubey.github.io/WinkUp/html/signup.html) |
+| index page | [View Signup](https://kalpesh-dubey.github.io/WinkUp/index.html) |
+
+
+**Project Links:**
+- [GitHub Repository](https://github.com/Kalpesh-Dubey/WinkUp)
+- [Main Live Website](https://kalpesh-dubey.github.io/WinkUp/)
 
 ---
 
-## 📸 Project Preview
+## ✨ Current Features
 
-\<!-- Add actual desktop, tablet and mobile screenshots here -->
+### User Interface
+- Welcome and navigation interface.
+- Login page.
+- Signup page.
+- Home feed layout.
+- Explore page.
+- User profile page.
+- Responsive layouts for different screen sizes.
+- Stories section and social media post cards.
+- Sidebar navigation and suggested accounts.
 
-| Desktop     | Tablet      | Mobile      |
-| ----------- | ----------- | ----------- |
-| Coming Soon | Coming Soon | Coming Soon |
+### JavaScript Functionality
+- Interactive form handling.
+- Login and signup form validation.
+- Password visibility toggle.
+- Input error handling.
+- DOM manipulation and event handling.
 
----
-
-## ✨ Current Pages
-
-### 1. Welcome Page
-
-- Introduction to WinkUp
-- Navigation to Login and Signup
-
-### 2. Login Page
-
-- Login interface
-- User input fields
-- Login UI design
-
-### 3. Signup Page
-
-- User registration interface
-- Signup form UI
-
-### 4. Home Feed
-
-- Stories section
-- Social media post cards
-- Post interaction UI
-- Sidebar navigation
-- Suggested accounts
-- Trending section
-- Responsive navigation
-
----
-
-## 🚀 Planned Features
-
-The following features will be developed progressively:
-
-- **Explore:** Discover posts and new content.
-- **Mood Feed:** Explore content based on Relax, Motivation, Learning, Travel, Fitness, and Creativity.
-- **Create Post:** Share images and captions.
-- **User Profiles:** Personal profiles, followers, and following.
-- **Social Interactions:** Likes, comments, and saved posts.
-- **Search:** Search for users and content.
-- **Authentication:** Secure registration and login.
-- **Dynamic Feed:** Personalized content from the database.
+### React Development — In Progress
+- Migrating existing pages into React.
+- Converting HTML into JSX.
+- Integrating existing CSS and image assets.
+- Creating React components.
+- Managing form inputs using `useState`.
+- Implementing controlled inputs.
+- Handling form submission and validation using React.
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Category           | Technologies        |
-| ------------------ | ------------------- |
-| Markup             | HTML5               |
-| Styling            | CSS3                |
-| Layout             | Flexbox, CSS Grid   |
-| Responsive Design  | CSS Media Queries   |
-| Programming        | JavaScript (ES6+)   |
-| Frontend Framework | React.js            |
-| Backend            | Node.js, Express.js |
-| Database           | MongoDB             |
-| Version Control    | Git & GitHub        |
+| Category | Technologies |
+|---|---|
+| Markup | HTML5, JSX |
+| Styling | CSS3, Flexbox, CSS Grid |
+| Programming | JavaScript (ES6+) |
+| Frontend Library | React.js |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Version Control | Git, GitHub |
+| Development Tools | VS Code |
 
-*Technologies will be introduced as development progresses.*
-
----
-
-## 📱 Responsive Design
-
-WinkUp follows a **mobile-first approach**, with the interface designed for different screen sizes.
-
-- Mobile devices
-- Tablets
-- Desktop screens
-
-The focus is on creating a consistent user experience across devices using responsive layouts, Flexbox, CSS Grid, and media queries.
+*React, Node.js, Express.js and MongoDB are being learned and progressively integrated into the project.*
 
 ---
 
@@ -107,95 +83,94 @@ The focus is on creating a consistent user experience across devices using respo
 ```text
 WinkUp/
 │
+├── backend/
+│
 ├── css/
-│   ├── home.css
-│   ├── login.css
-│   ├── signup.css
-│   └── welcome.css
+│
+├── frontend-react/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   ├── index.html
+│   └── package.json
 │
 ├── html/
-│   ├── home.html
-│   ├── login.html
-│   ├── signup.html
-│   │
-│   ├── images/
-│   ├── js/
-│   │   └── script.js
-│   │
-│   └── svg/
 │
+├── images/
+│
+├── js/
+│
+├── svg/
+│
+├── .gitignore
 ├── index.html
-│
 └── README.md
 ```
 
-*This represents the current project structure. It will evolve as new pages, components, and technologies are introduced.*
-
 ---
 
-## 🗺️ Development Roadmap
+## 🚀 Development Roadmap
 
-### Phase 1 — Project Planning & UI Design
-
-- [x] Project concept and feature planning
+### Phase 1 — Frontend Development
 - [x] Welcome page UI
 - [x] Login page UI
 - [x] Signup page UI
 - [x] Home feed UI
+- [x] Explore page UI
+- [x] Profile page UI
+- [x] Responsive layouts
+- [x] Basic form validation
+- [x] Password visibility toggle
 
-### Phase 2 — Responsive Frontend Development
+### Phase 2 — React.js Migration
+- [x] React project setup
+- [x] Signup component creation
+- [x] HTML to JSX conversion
+- [x] CSS and asset integration
+- [x] React state fundamentals
+- [x] Controlled form inputs
+- [ ] Complete React signup validation
+- [ ] Convert password visibility toggle to React
+- [ ] Login page migration
+- [ ] Home page migration
+- [ ] Explore and Profile page migration
+- [ ] React Router integration
 
-- [x] Mobile layout
-- [x] Tablet layout
-- [x] Desktop layout
-- [x] Flexbox implementation
-- [x] CSS Grid implementation
-- [x] Responsive navigation
-- [x] Layout and overflow debugging
-
-### Phase 3 — JavaScript Development
-
-- [ ] JavaScript fundamentals
-- [ ] DOM manipulation
-- [ ] Event handling
-- [ ] Form validation
-- [ ] Interactive features
-- [ ] Dynamic content
-
-### Phase 4 — React.js Frontend
-
-- [ ] React fundamentals
-- [ ] Components and props
-- [ ] State and hooks
-- [ ] React Router
-- [ ] API integration
-- [ ] Complete frontend architecture
-
-### Phase 5 — Backend Development
-
-- [ ] Node.js fundamentals
-- [ ] Express.js
+### Phase 3 — Backend Development
+- [x] Node.js and Express.js setup
 - [ ] REST API development
+- [x] Signup API integration
+- [ ] Login API integration
+- [x] Password hashing
 - [ ] Authentication and authorization
 - [ ] Server-side validation
 
-### Phase 6 — Database & Full-Stack Integration
-
-- [ ] MongoDB fundamentals
-- [ ] Database design
-- [ ] User management
-- [ ] Dynamic posts
-- [ ] Likes and comments
+### Phase 4 — Database Integration
+- [x] MongoDB connection
+- [x] User schema and model
+- [x] User registration and login
 - [ ] Profile management
-- [ ] Frontend and backend integration
+- [ ] Posts and interactions
 
-### Phase 7 — Testing & Deployment
+### Phase 5 — Full-Stack Integration
+- [ ] Connect React frontend with backend APIs
+- [ ] Dynamic user data
+- [ ] Create and share posts
+- [ ] Likes and comments
+- [ ] Follow and unfollow users
+- [ ] Search functionality
+- [ ] Notifications and messaging
 
+### Phase 6 — Testing and Deployment
 - [ ] Application testing
 - [ ] Error handling
-- [ ] Performance optimization
 - [ ] Security improvements
-- [ ] Production deployment
+- [ ] Performance optimization
+- [ ] Full-stack deployment
 
 ---
 
@@ -203,31 +178,40 @@ WinkUp/
 
 Through WinkUp, the development journey focuses on:
 
-- Understanding semantic HTML and modern CSS.
-- Building mobile-first responsive interfaces.
-- Improving problem-solving and debugging skills.
-- Understanding JavaScript and modern frontend development.
-- Learning component-based application architecture.
-- Working with APIs, servers, and databases.
-- Understanding authentication and authorization.
+- Building responsive and user-friendly web interfaces.
+- Strengthening JavaScript fundamentals.
+- Understanding React components and state management.
+- Learning backend development with Node.js and Express.js.
+- Working with REST APIs and MongoDB.
+- Implementing authentication and authorization.
 - Practicing Git and GitHub workflows.
-- Building and deploying a full-stack application.
+- Building and deploying a full-stack web application.
 
 ---
 
-## 🔮 Future Vision
+## 🔮 Future Features
 
-The long-term vision is to transform WinkUp from a static frontend project into a fully functional social media platform using the MERN stack.
-
-The application will gradually evolve through continuous learning, implementation, testing, and improvement.
+- User profiles and account settings.
+- Create and share posts.
+- Likes, comments and saved posts.
+- Follow and unfollow users.
+- Explore and search functionality.
+- Notifications.
+- Private messaging.
+- Personalized dynamic feed.
 
 ---
 
 ## 👨‍💻 Developer
 
-**Built with 💜 as a continuous learning and development project.**
+**Kalpesh Dubey**
 
-*From the first line of HTML to a complete full-stack application — one step at a time.*
+B.Sc. Information Technology Graduate  
+Aspiring Web Developer
+
+WinkUp is a personal learning and development project built through continuous experimentation, implementation, debugging and improvement.
+
+**Learning by building, one feature at a time.** 💜
 
 ---
 
